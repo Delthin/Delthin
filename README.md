@@ -19,14 +19,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Delthin/moon-a2ui">moon-a2ui ↗</a></h3>
-<p>A2UI 1.0 protocol, state, and runtime for MoonBit Native and JavaScript</p>
-<p><code>MoonBit</code> · <sub>最近推送：2026-12-01 UTC</sub></p>
-</td>
-<td width="50%" valign="top">
 <h3><a href="https://github.com/Delthin/moon-license-scan">moon-license-scan ↗</a></h3>
 <p>Native MoonBit scanner for per-file license evidence and release review.</p>
-<p><code>MoonBit</code> · <sub>最近推送：2026-11-27 UTC</sub></p>
+<p><code>MoonBit</code> · <sub>最近推送：2026-12-04 UTC</sub></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/Delthin/moon-a2ui">moon-a2ui ↗</a></h3>
+<p>A2UI 1.0 protocol, state, and runtime for MoonBit Native and JavaScript</p>
+<p><code>MoonBit</code> · <sub>最近推送：2026-12-04 UTC</sub></p>
 </td>
 </tr>
 <tr>
