@@ -19,26 +19,26 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Delthin/moon-license-scan">moon-license-scan ↗</a></h3>
-<p>Native MoonBit scanner for per-file license evidence and release review.</p>
-<p><code>MoonBit</code> · <sub>最近推送：2026-12-20 UTC</sub></p>
+<h3><a href="https://github.com/Delthin/dsh-plugins">dsh-plugins ↗</a></h3>
+<p>Independently versioned DSH plugins maintained by Delthin</p>
+<p><code>JavaScript</code> · <sub>最近推送：2026-12-21 UTC</sub></p>
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Delthin/moon-a2ui">moon-a2ui ↗</a></h3>
-<p>A2UI 1.0 protocol, state, and runtime for MoonBit Native and JavaScript</p>
+<h3><a href="https://github.com/Delthin/moon-license-scan">moon-license-scan ↗</a></h3>
+<p>Native MoonBit scanner for per-file license evidence and release review.</p>
 <p><code>MoonBit</code> · <sub>最近推送：2026-12-20 UTC</sub></p>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h3><a href="https://github.com/Delthin/moon-a2ui">moon-a2ui ↗</a></h3>
+<p>A2UI 1.0 protocol, state, and runtime for MoonBit Native and JavaScript</p>
+<p><code>MoonBit</code> · <sub>最近推送：2026-12-20 UTC</sub></p>
+</td>
+<td width="50%" valign="top">
 <h3><a href="https://github.com/Delthin/ClauseGuard">ClauseGuard ↗</a></h3>
 <p>对照法规与项目条款审查源码，以真实测试验证修复。Local, evidence-linked code review with openJiuwen.</p>
 <p><code>Python</code> · <sub>最近推送：2026-12-19 UTC</sub></p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/Delthin/dsh-plugins">dsh-plugins ↗</a></h3>
-<p>Independently versioned DSH plugins maintained by Delthin</p>
-<p><code>JavaScript</code> · <sub>最近推送：2026-12-15 UTC</sub></p>
 </td>
 </tr>
 </table>
